@@ -1,0 +1,748 @@
+
+===== PAGE 1 =====
+
+AI INNOVATION
+BUSINESS CHALLENGE
+Case Packet
+Impact Passaic
+Community Challenges in Passaic County
+
+===== PAGE 2 =====
+
+Table of Contents
+Impact Passaic Overview
+Summaries of the Challenges
+Challenge 1: Housing Readiness Assistant
+Challenge 2: SNAP Work & Volunteer Connect
+Challenge 3: Food Rescue
+1
+3
+4
+7
+9
+Case Information & Acknowledgement 12
+
+===== PAGE 3 =====
+
+AI Innovation Business Challenge: Impact Passaic Case
+Overview: Passaic County
+Passaic County has an overall population size of 524,118 and a total of 179,501 households.1 According to
+U.S. Census data,2 the predominate languages spoken at home in Passaic County are English (45.9%) and
+Spanish (39.6%). Other languages include: Other Indo-European languages, 8.2%; Asian and Pacific Islander
+languages, 2.4%; and Other languages, 3.9%.3
+Economic and social context
+The median household income in Passaic County is $87,351 with a 62.3% employment rate, and an 11.7%
+poverty rate. Passaic County has the 3rd largest number of households in the state receiving SNAP benefits:
+over 78,000 residents, comprised of 33,579 adults and 44,112 children.4 As of October 31, 2025, there were a
+total of 39,442 households that received SNAP benefits. Recipients of SNAP benefits reside within every
+municipality in Passaic County; see Table 1 for a summary of population, household, and SNAP recipient
+totals by municipality in Passaic County.
+Key service challenges impacting residents
+Some of the priority needs for residents in Passaic County are related to access to aXordable housing and
+homelessness prevention, food insecurity, mental health and addiction services, workforce development,
+education, support programs for at-risk youth.
+How county agencies support residents
+The mission of the Passaic County Department of Human Services is to provide fiscally responsible solutions
+in meeting the human services needs of residents across the life span. We do this by applying our
+professional expertise and leadership to:
+• Serve as a resource hub for human services
+• Identify human service needs of residents
+• Marshall and facilitate alliances and planning groups to address residents needs
+• Provide access to funds for service providers
+• Analyze and advocate for policies to drive service eXectiveness and eXiciencies
+• Enhance communication with and among providers and stakeholders
+1 U.S. Census Bureau. (2024). Passaic County, New Jersey, Profile. U.S. Department of Commerce. Retrieved
+from https://data.census.gov/profile/Passaic_County,_New_Jersey?g=050XX00US34031
+2 U.S. Census Bureau. (2024). Passaic County, New Jersey, Profile. U.S. Department of Commerce. Retrieved
+from https://data.census.gov/profile/Passaic_County,_New_Jersey?g=050XX00US34031
+3 U.S. Census Bureau. (2024). Passaic County, New Jersey, Profile. U.S. Department of Commerce. Retrieved
+from https://data.census.gov/profile/Passaic_County,_New_Jersey?g=050XX00US34031
+4 State of New Jersey, Department of Human Services. (2025). Current Program Statistics, September 2025.
+Division of Family Development. Retrieved from
+https://www.nj.gov/humanservices/dfd/news/reports/pdf/cps/2025/CPS_September2025.pdf
+1
+
+===== PAGE 4 =====
+
+How nonprofit and community partners are involved
+Nonprofit and community partners are involved through grant funded contracts or memoranda of
+understanding, where specific service or program needs are detailed with requirements for type of services to
+be provided, the level of service, data recording and reporting, financial reporting, etc. The types of programs
+oXered align with the four divisions of DHS: Youth Services, Mental Health and Addiction Services,
+Community Outreach and Family Services, and the Workforce Development Board. The types of services
+provided through those programs include: mental health, addiction treatment, NJ 211 (24/7 information and
+referral social services hotline), juvenile detention alternative initiatives, homeless prevention and housing,
+mortgage and foreclosure counseling, rental and utility assistance, and at-risk youth services.
+Impact Passaic project
+Impact Passaic is a multi-sector, collaborative eXort that aims to create scalable and sustainable programs
+to improve private and public service systems for individuals and families in Passaic County. This collective
+impact initiative aims to follow the philosophy of a common agenda, shared vision, and authentic
+collaborations through open trustful communications and accountability. The data-driven program
+collaborates with community members to develop and foster a culture of equity, respect, and trusting
+relationships for healthy and safe communities. Its mission: To create a community-driven system of change
+dedicated to improving the quality of lives of the Passaic County residents.
+Key partners involved
+Passaic County Department of Human Services, Passaic County Commissioners, Passaic County One Stop,
+mayors, Passaic County SheriX, William Paterson University, Passaic County Community College, CUMAC,
+United Way, Rutgers Cooperative, St. Joseph’s Hospital and Medical Center, other nonprofit organizations
+providing services for food, shelter, mental health and addiction, youth services, etc.
+Table 1
+Count of population, household, and households receiving SNAP benefits by municipality
+Total
+Total
+Total SNAP
+% SNAP
+Municipality
+Population
+Households
+Households
+HOUSEHOLDS
+Bloomingdale 7,686 3,023 136 4.50%
+Clifton 88,055 32,500 4,707 14.48%
+Haledon 8,936 3,252 694 21.34%
+Hawthorne 19,472 7,613 527 6.92%
+Little Falls 14,256 5,597 232 4.15%
+North Haledon 8,757 2,998 146 4.87%
+Passaic 69,651 20,434 7,512 36.76%
+Paterson 157,660 49,688 22,308 44.90%
+Pompton Lakes 11,010 4,142 243 5.87%
+Prospect Park 6,286 2,045 605 29.58%
+Ringwood 11,600 4,154 114 2.74%
+Totowa 10,919 3,892 316 8.12%
+Wanaque 11,162 4,350 98 2.25%
+Wayne 53,729 18,697 921 4.93%
+West Milford 24,634 9,799 322 3.29%
+Woodland Park 14,476 5,780 561 9.71%
+2
+
+===== PAGE 5 =====
+
+Challenge Overview & Selection Guide
+Participants in the AI Hackathon will select one of the following three challenges. Each challenge addresses a
+distinct service delivery issue currently facing Passaic County residents and partner organizations under the
+Impact Passaic initiative. While all challenges share a common community and policy context, they diXer in
+users, constraints, and solution design considerations. Teams should review all three summaries below
+before selecting a challenge.
+Challenge 1: Housing Readiness Assistant
+Individuals seeking permanent supportive housing, transitional housing, or rental assistance are required to
+possess critical identification and vital records, including a birth certificate, Social Security card, and
+government-issued photo ID. Many individuals experiencing homelessness lack one or more of these
+documents, preventing them from qualifying for housing services even when housing is available.
+This challenge focuses on simplifying and coordinating the fragmented processes required to replace missing
+documents across multiple government agencies. Solutions must account for strict privacy and security
+concerns, limited access to technology, transportation barriers, and the high-stress circumstances under
+which users are navigating these systems.
+Challenge 2: SNAP Work & Volunteer Connect
+Certain SNAP recipients are now required to complete and document an average of 80 hours per month of
+work, training, or volunteer activity to maintain eligibility for benefits. Meeting these requirements introduces
+challenges related to finding approved opportunities, tracking hours, obtaining verification, and submitting
+documentation to the county.
+This challenge centers on creating a streamlined, user-friendly way to connect individuals with qualifying
+work or volunteer opportunities and to log, verify, and submit required hours. Solutions must balance
+simplicity and accessibility with strong safeguards against fraud and misuse of benefits data.
+Challenge 3: Food Rescue
+Grocery stores and restaurants regularly discard food that is no longer sellable but still safe for consumption,
+while food pantries and shelters face increasing demand and limited resources. Coordinating food rescue
+eXorts is often manual, time-sensitive, and administratively burdensome for both donors and rescue
+organizations.
+This challenge explores how technology can simplify food donation reporting, matching, and pickup
+coordination, while maintaining food safety standards, liability protections, and accurate documentation for
+tax and compliance purposes.
+Selecting a Challenge
+Teams should refer to the detailed challenge brief in the following sections for full problem context,
+constraints, and design considerations.
+3
+
+===== PAGE 6 =====
+
+Challenge 1: Housing Readiness Assistant
+Problem Overview
+People experiencing homelessness are often missing
+the appropriate identification records to meet the
+requirements for being housing ready. The individual
+must be in possession of critical housing documents
+including: birth certificate or proof of citizenship/legal
+residency in the U.S.; social security card; government
+issued photo identification.
+individual is required to find the relevant steps and
+information individually for each record or ID they
+need to replace. The individual will need to know
+where to go to find the right agency or department they
+need to contact in order to get the replacement they
+need. Some records or IDs require an in-person
+appointment to obtain a replacement. Access to
+reliable transportation is often a typical
+barrier/challenge for persons experiencing
+homelessness.
+Who is aMected
+Any person experiencing homelessness and meets the
+eligibility requirements for receiving assistance in the
+form of Permanent Supportive Housing, Transitional
+Housing, or rental assistance. In Passaic County, 619
+persons identified as homeless during the 2025 Point
+in Time Count.
+How residents, staM, and partners interact
+The individual will need to supply personal information
+to apply for replacement records and IDs. Some of
+these forms can be filled out with the assistance of a
+navigator or an advocate, but some also require
+completing steps to visit a government department or
+agency oXice in person.
+Tools or processes currently in use
+There are some methods for ordering replacement IDs
+and vital records online, and some require being in
+person. Each ID and vital record has its own processes
+and forms because a diXerent government agency or
+department is responsible for issuing the record or ID.
+For example, the Social Security Administration has an
+online process to determine if a replacement social
+security card can be ordered online or if visiting in
+person is required.
+Policy and Program Context
+In order to receive social services such as Permanent
+Supportive Housing or Rental Assistance, the
+individual must be in possession of the appropriate
+vital records and ID in order to be housing ready. This
+is a federal requirement that is enforced at the state
+and county levels. Eligibility to receive the services will
+only be determined if the individual has supplied all of
+the required documents. The county Board of Social
+Services will determine eligibility by reviewing all
+documents. In some instances, if an individual is
+applying for permanent supportive housing and
+applying for a lease, they will be required to supply vital
+records and IDs as part of a background check with the
+landlord. If the individual does not have all of the
+necessary vital records and IDs in their possession at
+the time of verifying eligibility to receive services they
+will not be deemed eligible and will not receive the
+services they are applying for. Without an ID or vital
+record they can miss the opportunity to be placed in
+permanent housing, and will have to remain in
+emergency shelter or being unhoused.
+Pain points and ineMiciencies
+Some ineXiciencies are related to the various forms
+and locations for where to obtain information about
+how to acquire replacement records and IDs. Each
+department and agency has their own process and the
+Key Stakeholders and Users
+The primary users are the individual seeking housing
+assistance, and any family member, advocate, or case
+manager who may be assisting them in the process of
+applying for the supportive service. Secondary users
+are the government agencies and landlords who need
+access to the records to perform the necessary
+background checks to verify eligibility to the services.
+4
+
+===== PAGE 7 =====
+
+A common issue for persons experiencing
+homelessness is the diXiculty in safely storing or
+maintaining possession of their vital records and IDs.
+They can be easily lost, damaged, or stolen without a
+safe, permanent place to store them and access as
+needed.
+Constraints and Non-Negotiables
+Storing any vital records and IDs poses ethical and
+legal concerns. Data breaches are highly common in
+society and all of these records serve as the sole
+sources of proving an individual’s identity. While
+storing records digitally for easy access and reuse
+could be valuable for unhoused individuals, there is a
+serious risk if any images, data, or other personally
+identifiable information were breached in any manner.
+The solution does not need to store the vital records or
+the IDs as a primary goal. The primary goal is to reduce
+the barriers to accessing replacement documents—
+covering the process of determining which
+government agency/department to request the
+document/ID from, filing out the forms to submit for a
+replacement, and receiving a replacement document
+(either in person or via mail.) One additional feature
+could be connecting individuals to reliable
+transportation to agencies as needed.
+Opportunities for AI-Enabled Support
+AI can help determine which records are needed, from
+which agency/department, completing all of the
+paperwork, scheduling appointments when
+necessary, booking transportation as needed. Birth
+certificates need to be requested from the local health
+department where the individual was born. For
+example, some individuals in Paterson who are
+experiencing homelessness may have been born in
+Paterson, NJ and can contact the vital records
+department in Paterson, but some may have been
+born in another city, state, or territory, and will need to
+contact a diXerent oXice. Assisting in the process of
+locating the correct vital records oXice would simplify
+and expedite a tedious process.
+Multilingual translation will be useful for some
+individuals—the most predominant language spoken
+in Passaic County other than English is Spanish, and
+some Indo-European languages.
+The AI could also assist in keeping appointments. It
+would be ideal to be able to have a reminder that can
+be broadcast to several people/devices/email
+addresses, etc. so the reminder can go to both the
+individual and their advocate or case manager.
+What a strong student solution should address
+It is important to keep in mind that persons
+experiencing homelessness likely have limited access
+to a mobile device or a computer. This needs to be
+accessible from any device so the individual could
+access it from their own device, a public workstation,
+a device owned by a case manager, etc. Assigning an
+advocate login as a fail-safe for security access could
+be considered as a way to be able to login if the user
+forgot their password. The overall design should be
+simple as the user may have limited technology
+experience, is working to acquire their documents
+under moments of extreme stress and pressure, and
+may have limited time to file the necessary
+applications/paperwork. The fewer the steps required
+to complete the forms, and the less experience
+required to navigate the system overall the better.
+Scalability could have a component were the issuing
+government agency /department can submit status
+updates in real time as forms are process, IDs are
+created and ready for shipping, or in-person
+appointments are confirmed.
+5
+
+===== PAGE 8 =====
+
+Appendix: Information links of Challenge 1
+§ Overview of types of ID:
+o https://hhrctraining.org/system/files/paragraphs/download-file/file/2022-
+02/HHRC_ID_Toolkit_English_508_0.pdf
+§ https://www.cdc.gov/nchs/w2w/new_jersey.htm
+§ https://www.cdc.gov/nchs/w2w/
+§ https://www.nj.gov/health/vital/contact-us/faqs/index.shtml
+§ Links for driver’s license and non-driver ID:
+o https://www.usa.gov/state-motor-vehicle-services
+§ https://www.nj.gov/mvc/index.html
+§ https://www.nj.gov/mvc/license/nondriverid.htm
+§ https://www.nj.gov/mvc/drivertopics/movetonj.htm
+§ Links for birth certificate:
+o https://www.nj.gov/health/vital/
+§ Links for Social Security Card:
+o https://www.ssa.gov/number-card
+o https://www.ssa.gov/number-card/replace-card
+o https://www.ssa.gov/ssnumber/ss5doc.htm
+o https://www.defense.gov/Help-Center/Article/Article/2742452/requesting-military-records-
+including-dd-form-214/
+§ Links for green card:
+o https://www.uscis.gov/i-90
+§ Links for mailing address change:
+o https://moversguide.usps.com/mgo/disclaimer
+o https://travel.state.gov/content/travel/en/passports.html/passport_1738.html
+o https://travel.state.gov/content/travel/en/passports/how-apply/citizenship-evidence.html
+o https://travel.state.gov/content/travel/en/replace-certify-docs/requesting-a-record/replace-
+amend-CRBA.html
+§ Links for military ID:
+§ Links for Passport:
+6
+
+===== PAGE 9 =====
+
+Challenge 2: SNAP Work & Volunteer Connect
+Problem Overview
+The new requirements to maintain SNAP eligibility
+must complete an average of at least 80 hours each
+month doing one or any combination of the following
+activities: Working, either paid or in-kind; participating
+in a SNAP career or technical education program;
+volunteering. If the monthly hours are not completed,
+the individual will lose access to the SNAP benefits.
+opportunities that are eligible for SNAP requirements
+do not currently live in a single place where an
+individual can search.
+Who is aMected
+The new requirements for SNAP eligibility are for
+recipients between the ages of 18 and 64 may be
+subject to Able-Bodied Adults Without Dependents
+(ABAWD) work rules and time limits under federal
+rules.
+Why it matters to individuals and the county
+Passaic County has the 3rd largest number of
+households in the state receiving SNAP benefits: over
+78,000 residents, comprised of 33,579 adults and
+44,112 children. SNAP benefits are an assistance for
+low-income families to help purchase groceries to
+have healthy access to food.
+Pain points and ineMiciencies
+The primary ineXiciency is related to a standardized
+mode of submitting and approving the completed
+hours. Currently, the process will require obtaining
+hours worked or volunteer hours verification from the
+employer, then submitting it to the county Board of
+Social Services to review and approve. A tool that can
+centralize logging hours work/volunteer time, the
+employer verification, and the submission to the
+Board of Social Services would eliminate multiple
+steps and technical challenges for submitting
+appropriate paperwork.
+Locating approved employment and volunteer
+opportunities does not currently exist in a centralized
+tool or location. Searching for opportunities can
+broadly live across various government and corporate
+websites. To bring a central application portal together
+would improve the ease of searching for opportunities
+where SNAP-approved opportunities can be searched
+in a single tool, and easily connected to the time
+completion/approval requirements to validate
+compliance with the SNAP work/volunteer
+requirements.
+Current Processes/Systems: How residents,
+staM, and partners interact
+SNAP recipients must report the completed hours
+worked or volunteer time to the county Board of Social
+Services to maintain eligibility each month. The
+individuals must also search for employment and
+volunteer opportunities that are approved for meeting
+the SNAP requirements, log the hours completed, and
+submit the proof of hours completed to the county
+Board of Social Services to validate.
+Policy and Program Context
+Individuals must report the completed work or
+volunteer hours to the county Board of Social Services
+on a monthly basis. The individual must document
+proof of the hours completed and then submit it to the
+Board of Social Services to validate. If the monthly
+hours are not completed and validated, the individual
+will lose their SNAP benefits.
+Tools or processes currently in use
+This is a new process that is not fully defined, but the
+verification of completing work hours or volunteer
+hours require submitting proof of time completed to
+the county Board of Social Services to maintain
+eligibility. Similarly, any searches for job or volunteer
+Key Stakeholders and Users
+The primary users are the individual seeking to
+maintain SNAP benefits eligibility, a family member,
+advocate, or case manager who may be assisting them
+7
+
+===== PAGE 10 =====
+
+in the process of submitting eligibility paperwork.
+Secondary users are the county Board of Social
+Services and state level social services agencies to
+verify eligibility to maintain access to the services.
+Constraints and Non-Negotiables
+Storing any vital records and IDs poses ethical and
+legal concerns. Data breaches are highly common in
+society and all of these records serve as the sole
+sources of proving an individual’s identity. Theft of
+SNAP benefits identification numbers and cards are
+also frequently subject to theft as the numbers and
+cards carry monetary value. These IDs must be secure
+and safely stored in any tool, and cannot be easily
+hacked for an individual’s benefits to be stolen.
+approved hours to the county Board of Social Services
+to validate the hours requirement.
+Multilingual translation will be useful for some
+individuals—the most predominant language spoken
+in Passaic County other than English is Spanish, and
+some Indo-European languages.
+The AI could also assist in a work/volunteer hours
+scheduling tool. This can work two ways—from the
+individual’s end, they can post the times they are
+available to work for each day of the week; and from
+the employer’s end, they can schedule a shift.
+Opportunities for AI-Enabled Support
+AI can assist in the four main steps of the process:
+connecting work and volunteer opportunities that
+match the experience and location of the individual;
+logging the hours completed; logging the approval of
+the employer of the hours completed; submitting the
+What a strong student solution should address
+The overall design should be simple as the user may
+have limited technology experience, is working to
+acquire maintain eligibility under moments of extreme
+stress and pressure, and may have limited time to file
+the necessary paperwork. The fewer the steps
+required to complete the forms, job searches and
+logging hours, and the less experience required to
+navigate the system overall the better.
+Appendix: Information links for Challenge 2
+§ https://www.fns.usda.gov/snap/work-requirements/policies
+§ https://www.fns.usda.gov/snap/students
+§ https://www.nj.gov/humanservices/njsnap/apply/eligibility/abawd.shtml
+§ https://www.nj.gov/humanservices/njsnap/recipients/training/
+§ https://www.mynjhelps.gov/home
+§ https://www.cbpp.org/research/food-assistance/a-quick-guide-to-snap-eligibility-and-benefits
+8
+
+===== PAGE 11 =====
+
+Challenge 3: Food Rescue
+Problem Overview
+Many grocery stores and restaurants have food that
+expires daily that must be discarded to comply with
+food expiration dates that may still be fit for human
+consumption. Food expiration dates must be
+complied with at a retail level, and when the expiration
+date arrives the food must be sold or removed and
+discarded. Expiration dates do not mean that the food
+is no longer fit for consumption, and often good food is
+discarded that could be donated to food banks, food
+pantries, and shelters.
+providing opportunities for claiming donations on tax
+filings.
+Current Processes/Systems (How things work
+today)
+Currently, Table to Table is a main food rescue
+organization that operates within Passaic County.
+While the organization may have internal tools, the
+main process requires the organization calling,
+emailing, or texting business owners they already have
+established relationships with to coordinate food
+rescue pickups.
+Who is aMected
+Food waste impacts everyone in a community. It
+impacts the accessibility to healthy food for
+individuals who are at or below the poverty level or are
+a few paychecks from falling below the poverty level;
+business owners who are discarding food and are
+negatively impacted on an economic level; nonprofit
+organizations who are in need of food donations to
+serve their clients.
+Why it matters to individuals and the county
+Food waste matters to the county for several reasons.
+For residents in the county, Passaic County has the 3rd
+largest number of households in the state receiving
+SNAP benefits: over 78,000 residents, comprised of
+33,579 adults and 44,112 children. Increasing free
+access to food to supplement economic assistance
+such as SNAP benefits helps families meet the basic
+human needs for survival. For nonprofit organizations
+who serve or provide access to healthy food,
+increased costs and reduced funding for food banks in
+the U.S. by the USDA by millions of dollars impacts the
+ability to purchase enough food to serve everyone in
+need. For business owners, a food rescue program
+reduces waste and financial loss for the company, by
+Pain points and ineMiciencies
+There are two primary pain points and complications
+to address. First, the process for the business owner to
+document what food is available to rescue, find a
+rescue service, and scheduling pickup can be very
+time consuming. This can be a very manual process of
+making lists of what food and how much is available
+for rescue and then finding a service that is able to
+receive the donations. Simplifying the steps of logging
+food inventory and matching with a rescue service
+would eliminate tedious steps that often discourage
+donations.
+Second, maintaining paperwork to document these
+donations to report with annual tax filings can be
+tedious. Enabling a reporting feature for monthly,
+quarterly, and annual totals to use for tax filing would
+make the process simple and further encourage food
+rescue donations.
+Policy and Program Context
+Over 400 pounds of food per person are wasted each
+year in the United States.5 According to the New Jersey
+Department of Environmental Protection, reducing
+food waste by 15% could feed 25 million Americans. 6
+5 National Resources Defense Council. (2017).
+Wasted: How America is Losing up to 40 Percent of its
+Food From Farm to Fork to Landfill. Retrieved from
+https://www.nrdc.org/sites/default/files/wasted-
+2017-executive-summary.pdf
+6 State of New Jersey, Department of Environmental
+Protection. (2025). Facts About Food Waste. Division
+9
+
+===== PAGE 12 =====
+
+Presently, New Jersey does not have a state-level
+mandate for food waste diversion or bans. A state-
+wide food rescue policy or program would reduce
+waste (which can reduce methane emissions from
+landfills7) and address food security.
+An estimated 11.7% of New Jersey residents
+experience food insecurity.8 The New Jersey OXice of
+Food Security defines food security as, “when all
+people, at all times, have physical, social and
+economic access to suXicient, safe and nutritious
+food that meets their dietary needs and food
+preferences for an active and healthy life."9 In 2025, the
+passing of H.R.
+-110 cut $1billion in federal funding for
+USDA food programs. The funding is used to purchase
+food for food banks throughout the country. The
+budget cuts further strains the food banks that
+struggle to meet the increasing demand of individuals
+experiencing food insecurity.11
+The New Jersey Food Insecurity Index12 measures
+the level of intensity of food insecurity throughout the
+state to identify and map where food access
+challenges are located. The scores are calculated and
+mapped at the census tract block level, which allows
+for a hyper-local measurement of food insecurity. This
+allows for a more granular analysis by neighborhoods,
+as opposed to a broader measurement at the
+municipal or county level within the state. The average
+food insecurity score for New Jersey is 28.559 and the
+average food insecurity score for Passaic County is
+39.21. Passaic County has census block segments
+of Sustainable Waste Management. Retrieved from
+https://dep.nj.gov/dshw/swpl/fw/facts/#4
+7 United States Environmental Protection Agency.
+(2020). Wasted Food Measurement Methodology
+Scoping Memo. Sustainable Materials Management.
+Retrieved from
+https://www.epa.gov/sites/default/files/2020-
+06/documents/food_measurement_methodology_sc
+oping_memo-6-18-20.pdf.
+8 New Jersey OXice of the Food Security Advocate.
+(2026). Strategic Plan for Food Security in New Jersey.
+Retrieved from https://nj.gov/foodsecurity/food-
+security/stategic-plan/.
+9 New Jersey OXice of the Food Security Advocate.
+(2026). Strategic Plan for Food Security in New Jersey.
+that are above the statewide average Food Insecurity
+Index Scores in 13 out of 16 municipalities:
+Bloomingdale, Clifton, Haledon, Hawthorne, Passaic,
+Paterson, Pompton Lakes, Prospect Park, Totowa,
+Wanaque, Wayne, West Milford, and Woodland Park.
+Designing a food rescue program would enhance food
+access to residents of Passaic County and reduce the
+environment impact of food waste.
+Key Stakeholders and Users
+The primary users are the business owners looking to
+reduce food waste and the food rescue services
+collecting the food to make it available to individuals
+who need assistance in accessing healthy food.
+Constraints are primarily concerned with time. Food
+rescue services need to occur in real time before the
+food ages and is no longer fit for human consumption.
+Constraints and Non-Negotiables
+If the tool is generating reports for tax records, the safe
+store of tax business IDs will be essential for
+protecting business owners and food rescue services
+from fraud. If AI will assist in image recognition and
+generating profiles about the food available for rescue,
+it cannot create nutritional information that is not
+precise and valid. Nutritional information
+communicates important details that might be
+necessary for food allergy warnings or indicating what
+is fit for human consumption. The risk could result in
+health complications or death, so accuracy is critical.
+Retrieved from https://nj.gov/foodsecurity/food-
+security/stategic-plan/.
+10 H.R.1 - An act to provide for reconciliation pursuant
+to title II of H. Con. Res. 14. (2025).
+Retrieved from https://www.congress.gov/bill/119th-
+congress/house-bill/1.
+11 Talbot, R., Santa Cruz, N. (2025). Trump Canceled
+94 Million Pounds of Food Aid. Retrieved from
+https://projects.propublica.org/trump-food-cuts/.
+12 Trenton Health Team. (2025). New Jersey Statewide
+Food Insecurity Index. Retrieved from
+https://experience.arcgis.com/experience/834bef4af
+760415c95cbdd930af62ce0/page/Home
+10
+
+===== PAGE 13 =====
+
+Opportunities for AI-Enabled Support
+AI can assist in three steps of the process: generating
+reports on the daily totals of food rescue donations to
+log for tax donation purposes for the business owner,
+and logging received totals of food rescue donations
+for the food rescue service to report for tax purposes.
+Compiling and generating food donation information –
+how could AI image recognition assist where the
+business owner can take a photo of the item available
+for rescuing and generating the associated
+information about the item? The business owner can
+verify the information and input the final number of
+items or estimated weight available.
+Multilingual translation will be useful for some
+individuals – the most predominant language spoken
+in Passaic County other than English is Spanish, and
+some Indo-European languages.
+The AI could also assist in a pickup scheduling tool.
+This can work two ways- from the business owner’s
+end, they can post the times they are available for a
+pickup for each day of the week; and from the food
+rescue service end, they can schedule a pickup time
+based on the business owner’s availability.
+What a strong student solution should address
+The overall design should allow for a simple process
+for a business owner to upload or announce what food
+is available for rescue.
+Students should think through the end-to-end
+journey – from the moment food is identified for
+removal to when it reaches a rescue service – and
+understand the roles of each stakeholder (business
+owner, rescue organization, county). However, do not
+attempt to build the entire ecosystem. Focus
+intentionally on one specific part of the process,
+execute it well, and show how your component fits into
+a larger workflow.
+Appendix: Information links for Challenge 3
+§ Donation liability laws:
+o https://www.congress.gov/104/crpt/hrpt661/CRPT-104hrpt661.pdf
+o https://www.nj.gov/agriculture/pdf/Guidance%20Document-
+Food%20Donation%20Liability.pdf
+o https://chlpi.org/wp-content/uploads/2022/01/NJ-Liability-Protection-Fact-Sheet-Final-2.pdf
+§ Donation Guidelines from Table to Table:
+o https://tabletotable.org/wp-content/uploads/2025/07/New-Table-to-Table-Food-Donation-
+Guidelines.pdf
+§ Other information links:
+o https://dep.nj.gov/dshw/swpl/fw/donations/
+o https://www.usda.gov/sites/default/files/documents/usda-good-samaritan-faqs.pdf
+o https://www.sustainablejersey.com/fileadmin/media/Actions_and_Certification/Actions/Health
+_and_Wellness/NJ_Food_Donation_Guidance_Document.pdf
+o https://chlpi.org/wp-content/uploads/2022/01/New-Jersey-Tax-Incentives-Legal-Fact-
+Sheet_Final_2.pdf
+§ IRS charitable contributions information links:
+o https://www.irs.gov/charities-non-profits/charitable-organizations/charitable-contribution-
+deductions
+o https://www.irs.gov/pub/irs-pdf/p526.pdf
+o https://www.irs.gov/charities-non-profits/tax-exempt-organization-search-deductibility-status-
+codes
+11
+
+===== PAGE 14 =====
+
+Case Development & Acknowledgment
+Case Development
+This case packet was prepared collaboratively between the Cotsakos College of Business at William
+Paterson University and the Passaic County Department of Human Services as part of the Impact Passaic
+initiative. The case materials were developed to provide students with exposure to real-world public
+sector challenges and to support applied, interdisciplinary problem solving.
+The primary purpose of this case is educational. It is intended to facilitate experiential learning and to
+encourage the identification of promising, responsible, and feasible solution concepts. Participation in
+this hackathon does not constitute a formal procurement process, request for proposals, or contractual
+commitment by Passaic County or William Paterson University.
+Use of Information and Limitations
+The information contained in this case packet is based on materials and descriptions provided during the
+case development process. While reasonable efforts have been made to ensure accuracy, completeness,
+and relevance, the materials are provided for educational purposes only and may not reflect the most
+current policies, procedures, or data.
+Participants should not interpret the case materials as legal guidance, policy determinations, or official
+program directives. Any solution concepts developed by participants must independently consider
+applicable laws, regulations, and compliance requirements. Neither William Paterson University nor
+Passaic County assumes responsibility for errors, omissions, or outcomes resulting from the use of this
+material outside the educational context of the hackathon.
+Acknowledgment
+The development of this case reflects the collaboration and engagement of leaders and staff within the
+Passaic County Department of Human Services and William Paterson University. We gratefully
+acknowledge the contributions of:
+Passaic County
+Dr. Arti Kakkar, Executive Director
+Francine Vince, Deputy Director
+Catherine McGowan, Impact Passaic Coordinator
+William Paterson University
+Michael Gatlin, Operations Manager, Russ Berrie Institute of Professional Sales
+Peter Caiazzo, Director, Global Business & Finance Institute
+Dr. Sarbjeet Singh Rayat, Director, Center for Socially Responsible Entrepreneurship and Innovation
+© 2026 William Paterson University. All rights reserved.
+Developed in collaboration with the Passaic County Department of Human Services. It may not be reproduced,
+distributed, or used outside its intended academic context without written permission.
